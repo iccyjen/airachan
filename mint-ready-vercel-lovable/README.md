@@ -1,0 +1,9 @@
+# Mint NFT — Deploy Ready for Vercel & Lovable
+
+Environment variables required:
+
+```
+NEXT_PUBLIC_THIRDWEB_CLIENT_ID=
+NEXT_PUBLIC_CONTRACT_ADDRESS=0xf91387e69B21E1914AA5Fc8A40E36C2219cf918c
+NEXT_PUBLIC_CHAIN_ID=8453
+```
